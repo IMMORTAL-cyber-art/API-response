@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+.git-credentials
+credentials.*
+secrets.*
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build and test output
+dist/
+build/
+coverage/
+
+# Logs, editor swap files, and operating-system noise
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
