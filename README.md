@@ -36,4 +36,4 @@ Collection `GET` returns a `data` array and version metadata; item `GET` returns
 
 ## GitHub Pages
 
-The project is static and can be published from the repository root or the `/api-evolution-lab` folder using GitHub Pages. Keep `index.html`, `style.css`, and `script.js` together in the published directory. No external fonts or runtime dependencies are required; the CSS uses local system-font fallbacks.
+The project files are in the repository root. In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, then save. GitHub Pages will use the root `index.html`; its stylesheet and script references are relative sibling paths. No external fonts or runtime dependencies are required; the CSS uses local system-font fallbacks.
